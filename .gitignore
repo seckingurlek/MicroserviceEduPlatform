@@ -1,0 +1,4 @@
+*.vsix
+bin/
+obj/
+.vs/

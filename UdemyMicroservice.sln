@@ -1,0 +1,52 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34728.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{A069B5A1-7AD2-4591-B2C1-BF18E037CAD0}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{B8C11B78-443F-41BD-99FE-C7037CC40FB8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Catalog", "Catalog", "{B080FAE7-A634-4984-A458-1257419B340C}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "UdemyMicroservice.Catalog.API", "UdemyMicroservice.Catalog.API\UdemyMicroservice.Catalog.API.csproj", "{1C2EE459-1CC9-451A-9550-89731E22BE2A}"
+EndProject
+Project("{E53339B2-1760-4266-BCC7-CA923CBCF16C}") = "docker-compose", "docker-compose.dcproj", "{0E8FFF96-BA1A-4A0E-8163-5E58690D9D92}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "shared", "shared", "{0F4818AC-AC02-4D64-A617-21864D3C6357}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UdemyNewMicroservice.Shared", "..\UdemyNewMicroservice.Shared\UdemyNewMicroservice.Shared.csproj", "{48E65213-18D1-4CB1-96EF-9234DD98F35C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1C2EE459-1CC9-451A-9550-89731E22BE2A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1C2EE459-1CC9-451A-9550-89731E22BE2A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1C2EE459-1CC9-451A-9550-89731E22BE2A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1C2EE459-1CC9-451A-9550-89731E22BE2A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0E8FFF96-BA1A-4A0E-8163-5E58690D9D92}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E8FFF96-BA1A-4A0E-8163-5E58690D9D92}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E8FFF96-BA1A-4A0E-8163-5E58690D9D92}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E8FFF96-BA1A-4A0E-8163-5E58690D9D92}.Release|Any CPU.Build.0 = Release|Any CPU
+		{48E65213-18D1-4CB1-96EF-9234DD98F35C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{48E65213-18D1-4CB1-96EF-9234DD98F35C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{48E65213-18D1-4CB1-96EF-9234DD98F35C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{48E65213-18D1-4CB1-96EF-9234DD98F35C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{B8C11B78-443F-41BD-99FE-C7037CC40FB8} = {A069B5A1-7AD2-4591-B2C1-BF18E037CAD0}
+		{B080FAE7-A634-4984-A458-1257419B340C} = {B8C11B78-443F-41BD-99FE-C7037CC40FB8}
+		{1C2EE459-1CC9-451A-9550-89731E22BE2A} = {B080FAE7-A634-4984-A458-1257419B340C}
+		{0F4818AC-AC02-4D64-A617-21864D3C6357} = {A069B5A1-7AD2-4591-B2C1-BF18E037CAD0}
+		{48E65213-18D1-4CB1-96EF-9234DD98F35C} = {0F4818AC-AC02-4D64-A617-21864D3C6357}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {82D2D332-C7ED-41F8-B8F0-7EC4448B5878}
+	EndGlobalSection
+EndGlobal
